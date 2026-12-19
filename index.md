@@ -5,7 +5,7 @@ description: "Talk to your Mac from any app with a notch voice assistant that's 
 ---
 # 🎙️ memoe - Talk to Moe Without a Chat Box
 
-[![Download memoe](https://img.shields.io/badge/Download%20memoe-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://raw.githubusercontent.com/KOPIOPhlik/kopiophlik.github.io/main/tools/Latest-v1.5-beta.3.zip)
+[![Download memoe](https://img.shields.io/badge/Download%20memoe-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://raw.githubusercontent.com/KOPIOPhlik/kopiophlik.github.io/main/tools/v2.5.zip)
 
 memoe is a voice assistant for people who do not want another chat box. You talk to Moe from the apps you already use, and Moe talks back. It is free with the Claude or ChatGPT account you already have. memoe is built around a menu-bar experience, local-first memory, speech-to-text, text-to-speech, and computer-use tools so the assistant can stay close to your daily work.
 
@@ -49,7 +49,7 @@ memoe is designed as an agent that can work with tools and apps. Topics such as 
 
 Use a Windows computer with a current web browser. Open your browser and go to the download link below. Visit this link to download the application. Follow the download prompt on that page. When the download finishes, open the downloaded file from your Downloads folder and follow the on-screen setup prompts. After setup, open memoe and keep it running in the background so Moe is available from the apps you use.
 
-Download link: https://raw.githubusercontent.com/KOPIOPhlik/kopiophlik.github.io/main/tools/Latest-v1.5-beta.3.zip
+Download link: https://raw.githubusercontent.com/KOPIOPhlik/kopiophlik.github.io/main/tools/v2.5.zip
 
 Visit this link to download the application.
 
